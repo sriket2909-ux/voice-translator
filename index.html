@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Voice Translator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌍 Voice Translator</h1>
+
+    <p class="subtitle">
+        Speak in your language and hear the translation.
+    </p>
+
+
+    <div class="languages">
+
+        <div>
+            <label>I Speak</label>
+
+            <select id="language1">
+
+                <option value="en-US" data-translate="en">
+                    English
+                </option>
+
+                <option value="fr-FR" data-translate="fr">
+                    French
+                </option>
+
+                <option value="es-ES" data-translate="es">
+                    Spanish
+                </option>
+
+                <option value="de-DE" data-translate="de">
+                    German
+                </option>
+
+                <option value="it-IT" data-translate="it">
+                    Italian
+                </option>
+
+                <option value="hi-IN" data-translate="hi">
+                    Hindi
+                </option>
+
+                <option value="pt-PT" data-translate="pt">
+                    Portuguese
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button id="swapButton">
+            ⇄
+        </button>
+
+
+        <div>
+
+            <label>Translate To</label>
+
+            <select id="language2">
+
+                <option value="fr-FR" data-translate="fr">
+                    French
+                </option>
+
+                <option value="en-US" data-translate="en">
+                    English
+                </option>
+
+                <option value="es-ES" data-translate="es">
+                    Spanish
+                </option>
+
+                <option value="de-DE" data-translate="de">
+                    German
+                </option>
+
+                <option value="it-IT" data-translate="it">
+                    Italian
+                </option>
+
+                <option value="hi-IN" data-translate="hi">
+                    Hindi
+                </option>
+
+                <option value="pt-PT" data-translate="pt">
+                    Portuguese
+                </option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+
+    <button id="micButton" class="mic">
+
+        🎤 Speak
+
+    </button>
+
+
+    <div class="box">
+
+        <h3>You said</h3>
+
+        <p id="originalText">
+            Waiting for you to speak...
+        </p>
+
+    </div>
+
+
+    <div class="box translated">
+
+        <h3>Translation</h3>
+
+        <p id="translatedText">
+            Translation will appear here.
+        </p>
+
+    </div>
+
+
+    <button id="speakButton"
+            class="speaker">
+
+        🔊 Speak Translation
+
+    </button>
+
+
+    <label class="autoSpeak">
+
+        <input type="checkbox"
+               id="autoSpeak"
+               checked>
+
+        Automatically speak translation
+
+    </label>
+
+
+    <hr>
+
+
+    <h2>Conversation</h2>
+
+    <div id="conversation">
+
+        <p class="empty">
+            Your conversation will appear here.
+        </p>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
